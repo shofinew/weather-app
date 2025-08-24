@@ -1,0 +1,61 @@
+*{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+}
+body{
+      background-color: beige;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+}
+.wather_app{
+      background-color: white;
+      padding: 20px;
+      height: 400px;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 5px 5px 5px 5px black;
+}
+.city{
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+}
+#btn{
+      margin-top: 10px;
+      background-color: green;
+      padding: 10px;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+      outline: none;
+}
+button:hover{
+      background-color: #03c503;
+}
+#showData{
+      margin-top: 10px;
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+      color: green;
+      background-color: #c6f2e6;
+      padding: 5px;
+      border-radius: 10px;
+}
+#demo{
+      margin-top: 10px;
+      text-align: center;
+      font-size: 15px;
+      font-weight: bold;
+      background-color: #fff;
+      padding: 5px;
+      border-radius: 10px;
+      color: black;
+      font-family: Arial, Helvetica, sans-serif;
+}
+.danger{
+      color: red;
+}
